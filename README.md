@@ -1,7 +1,9 @@
 
 <div align="center">
-
-# DEV PATEL
+  
+<p align="center">
+  <img src="./assets/profile-header.svg" alt="Dev Patel — Engineering Portfolio" width="100%"/>
+</p>
 
 ### Artificial Intelligence · Applied Mathematics · Engineering
 
