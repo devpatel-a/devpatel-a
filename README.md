@@ -19,7 +19,11 @@
 - Software Development Intern — Autonomous AI at Arvind GCC.
 - Exploring intelligent memory systems, machine learning and applied mathematics.
 - Building research-oriented engineering products.
+## Engineering Dashboard
 
+<div align="center">
+  <img src="./github-metrics.svg" alt="GitHub Engineering Dashboard" width="100%"/>
+</div>
 ## Research & Development
 
 | Project | Domain | Status |
