@@ -29,12 +29,15 @@
 
 ## Research & Development
 
-| Project | Domain | Status |
-| :--- | :--- | :--- |
-| [AutoMemoryOS](https://github.com/devpatel-a/automemory-os) | AI Memory & Knowledge Reasoning | In Development |
-| [AERIS](https://github.com/devpatel-a/AERIS) | AI-Enabled Digital Twin | Prototype |
-| DriveSense AI | Computer Vision & Embedded Systems | In Development |
-| Industrial Digital Twin | Engineering Research | Ongoing |
+<p align="center">
+  <img src="./assets/projects.svg" alt="Engineering and Research Projects" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/devpatel-a/automemory-os">AutoMemoryOS Repository</a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/devpatel-a/AERIS">AERIS Repository</a>
+</p>
 
 ## Technical Stack
 
