@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390">
+
+  <style>
+    .card { fill:#101c2d; stroke:#27496b; stroke-width:1.5; }
+    .name { fill:#79c0ff; font: bold 23px Arial,sans-serif; }
+    .desc { fill:#b8c9db; font: 15px Arial,sans-serif; }
+    .stack { fill:#79c0ff; font: 13px monospace; }
+    .status { fill:#3fb950; font: 13px Arial,sans-serif; }
+  </style>
+
+  <!-- AutoMemoryOS -->
+  <g transform="translate(5,5)">
+    <rect class="card" width="435" height="180" rx="12"/>
+    <rect x="0" y="12" width="4" height="156" rx="2" fill="#58a6ff"/>
+    <text class="name" x="22" y="35">AutoMemoryOS</text>
+    <text class="desc" x="22" y="65">Cognitive memory and knowledge</text>
+    <text class="desc" x="22" y="86">reasoning architecture.</text>
+    <text class="stack" x="22" y="120">Python / AI / PostgreSQL</text>
+    <circle cx="27" cy="151" r="4" fill="#3fb950"/>
+    <text class="status" x="39" y="155">In Development</text>
+  </g>
+
+  <!-- AERIS -->
+  <g transform="translate(460,5)">
+    <rect class="card" width="435" height="180" rx="12"/>
+    <rect x="0" y="12" width="4" height="156" rx="2" fill="#58a6ff"/>
+    <text class="name" x="22" y="35">AERIS</text>
+    <text class="desc" x="22" y="65">AI-enabled real-time aero engine</text>
+    <text class="desc" x="22" y="86">digital twin.</text>
+    <text class="stack" x="22" y="120">TypeScript / AI / Simulation</text>
+    <circle cx="27" cy="151" r="4" fill="#3fb950"/>
+    <text class="status" x="39" y="155">Prototype</text>
+  </g>
+
+  <!-- DriveSense -->
+  <g transform="translate(5,200)">
+    <rect class="card" width="435" height="180" rx="12"/>
+    <rect x="0" y="12" width="4" height="156" rx="2" fill="#58a6ff"/>
+    <text class="name" x="22" y="35">DriveSense AI</text>
+    <text class="desc" x="22" y="65">Intelligent driver monitoring</text>
+    <text class="desc" x="22" y="86">and safety system.</text>
+    <text class="stack" x="22" y="120">Python / Computer Vision / RPi</text>
+    <circle cx="27" cy="151" r="4" fill="#3fb950"/>
+    <text class="status" x="39" y="155">In Development</text>
+  </g>
+
+  <!-- Industrial Digital Twin -->
+  <g transform="translate(460,200)">
+    <rect class="card" width="435" height="180" rx="12"/>
+    <rect x="0" y="12" width="4" height="156" rx="2" fill="#58a6ff"/>
+    <text class="name" x="22" y="35">Industrial Digital Twin</text>
+    <text class="desc" x="22" y="65">Industrial system architecture and</text>
+    <text class="desc" x="22" y="86">intelligent monitoring research.</text>
+    <text class="stack" x="22" y="120">Research / Systems Engineering</text>
+    <circle cx="27" cy="151" r="4" fill="#3fb950"/>
+    <text class="status" x="39" y="155">Ongoing Research</text>
+  </g>
+
+</svg>
