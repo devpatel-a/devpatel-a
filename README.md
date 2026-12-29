@@ -21,9 +21,10 @@
 - Building research-oriented engineering products.
 ## Engineering Dashboard
 
-<div align="center">
-  <img src="./github-metrics.svg" alt="GitHub Engineering Dashboard" width="100%"/>
-</div>
+<p align="center">
+  <img src="./github-metrics.svg" width="75%" alt="Engineering Dashboard"/>
+</p>
+
 ## Research & Development
 
 | Project | Domain | Status |
