@@ -42,6 +42,16 @@
 
 </div>
 
+## Contribution Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devpatel-a/devpatel-a/output/snake.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devpatel-a/devpatel-a/output/snake-light.svg">
+    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/devpatel-a/devpatel-a/output/snake.svg" width="100%">
+  </picture>
+</p>
+
 ## Research Interests
 
 - Artificial Intelligence & Machine Learning
